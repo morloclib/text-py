@@ -1,4 +1,4 @@
-module test-text-py (test)
+module text-py.test (test)
 
 import text.test (test)
 import text-py
